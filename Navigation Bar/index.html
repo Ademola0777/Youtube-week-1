@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Responsive Nav Bar - Khaleed.dev</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav-bar">
+          <a href="#" class="nav-logo"
+            ><i class="bi bi-leaf"></i> Khaleed.dev</a
+          >
+
+          <div class="nav-toggle" id="nav-toggle">
+            <i class="bi bi-list nav-burger"></i>
+            <i class="bi bi-x nav-close"></i>
+          </div>
+        </div>
+
+        <!-- Nav menu -->
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link">Home</a></li>
+
+            <li><a href="#" class="nav-link">Company</a></li>
+
+            <!-- Dropdown 1 -->
+            <li class="dropdown-item">
+                <div class="nav-link">
+                   Analytics <i class="bi bi-chevron-down dropdown-arrow"></i>
+                </div>
+
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="#" class="dropdown-link">
+                          <i class="bi bi-pie-chart"></i> Overview
+                        </a>
+                    </li>
+
+                     <li>
+                        <a href="#" class="dropdown-link">
+                          <i class="bi bi-arrow-down-up"></i> Transactions
+                        </a>
+                    </li>
+
+                    <!-- Submenu 1 -->
+                     <li class="dropdown-subitem">
+                       <div class="dropdown-link">
+                        <i class="bi bi-graph-up"></i> Reports <i class="bi bi-plus dropdown-add"></i>
+                       </div>
+
+                       <ul class="dropdown-submenu">
+                        <li>
+                          <a href="#" class="dropdown-sublink">
+                            <i class="bi bi-file-text"></i> Documents
+                          </a>
+                        </li>
+
+                         <li>
+                          <a href="#" class="dropdown-sublink">
+                            <i class="bi bi-cash"></i> Payments
+                          </a>
+                        </li>
+
+                         <li>
+                          <a href="#" class="dropdown-sublink">
+                            <i class="bi bi-coin"></i> Refunds
+                          </a>
+                        </li>
+                        
+                       </ul>
+                    </li>
+                </ul>
+
+            </li>
+
+            <li><a href="#" class="nav-link">Products</a></li>
+
+             <!-- Dropdown 2 -->
+            <li class="dropdown-item">
+                <div class="nav-link">
+                  Users  <i class="bi bi-chevron-down dropdown-arrow"></i>
+                </div>
+
+                  <ul class="dropdown-menu">
+                    <li>
+                        <a href="#" class="dropdown-link">
+                          <i class="bi bi-person"></i> Profiles
+                        </a>
+                    </li>
+
+                     <li>
+                        <a href="#" class="dropdown-link">
+                          <i class="bi bi-lock"></i> Accounts
+                        </a>
+                    </li>
+
+                     <li>
+                        <a href="#" class="dropdown-link">
+                          <i class="bi bi-chat-right-dots"></i> Messages
+                        </a>
+                    </li>
+                </ul>
+                
+            </li>
+
+            <li><a href="#" class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+  </body>
+
+    <script src="script.js"></script>
+</html>

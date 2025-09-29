@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Global Variables */
+:root{
+    --header-height:3.5rem;
+
+    /* colors */
+    --primary-color:#5D7B6F ;
+    --secondary-color: black;
+    --text-color: #b4b4b4f7;
+    --body-color: #ffff;
+    --shadow-color: #12121218;
+
+    /* Font and typography */
+    --body-font: "Monteserrat", sans-serif;
+    --normal-font: .938rem;
+    --small-font: .75rem;
+   
+
+    --font-regular: 400;
+    --font-semi-bold: 600;
+
+    /* z-index */
+    --z-tooltip: 10;
+    --z-fixed: 100;
+}
+
+
+/* Responsive Font */
+@media screen and (min-width: 1150px) {
+    :root {
+        --normal-font:1rem;
+        --small-font:.813rem;
+    }
+}
+
+    /* Global Css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Monteserrat', sans-serif;
+}
+
+body {
+    background-color: var(--body-color);
+    font-size: var(--normal-font);
+    color: var(--text-color);
+    transition: background-color .4s;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: 110%;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    all: unset;
+}
+
+/* Resusable classes */
+.container {
+    margin-inline: 1.5rem;
+}
+
+.main {
+    padding-top: 5rem;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: var(--z-fixed);
+    margin: .75rem;
+    cursor: pointer;
+}
+
+.header-container {
+    width: 100%;
+    height: var(--header-height);
+    background-color: var(--body-color);
+    box-shadow: 0 2px 24px var(--shadow-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 1.5rem;
+    border-radius: 1rem;
+    transition: background-color .4s;
+}
+
+.header-logo {
+    display: inline-flex;
+    align-items: center;
+    column-gap: .25rem;
+}
+
+.header-logo i {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+.header-logo span {
+    color: var(--secondary-color);
+    font-weight: var(--font-semi-bold);
+}
+
+.header-toggle {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    left: -120%;
+    top: 0;
+    bottom: 0;
+    z-index: var(--z-fixed);
+    width: 288px;
+    background-color: var(--body-color);
+    box-shadow: 2px 0 24px var(--shadow-color);
+    padding-block: 1.5rem;
+    transition: left .4s, background-color.4s width .4s;
+    border-radius: 1rem;
+    margin: .75rem;
+}
+
+.sidebar-container,
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+}
+
+.sidebar-container {
+    height: 100%;
+    overflow: hidden;
+}
+
+.sidebar-user {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    align-items: center;
+    column-gap: 1rem;
+    
+    padding-left: 2rem;
+}
+
+.sidebar-img {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    display: grid;
+    justify-items: center;
+    border-radius: 50%;
+}
+
+.sidebar-img img {
+    position: absolute;
+    bottom: -5px;
+}
+
+.sidebar-info h3 {
+    font-size: var(--normal-font);
+    color: var(--secondary-color);
+    transition: color 4s;
+}
+
+.sidebar-info span {
+    font-size: var(--small-font);
+}
+
+.sidebar-content {
+    overflow: hidden auto;
+}
+
+
+
+.sidebar-title {
+    width: max-content;
+    font-size: var(--small-font);
+    font-weight: var(--font-semi-bold);
+    padding-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.sidebar-list,
+.sidebar-actions {
+    display: grid;
+    row-gap: 1.5rem;
+}
+
+.sidebar-link {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    align-items: center;
+    column-gap: 1rem;
+    color: var(--text-color);
+    padding-left: 2rem;
+    transition: color .4s, opacity .4s;
+}
+
+.sidebar-link i {
+    font-size: 1.25rem;
+}
+
+.sidebar-link span {
+    font-weight: var(--font-semi-bold);
+} 
+
+.sidebar-link:hover {
+    color: var(--primary-color)
+}
+
+.sidebar-actions {
+    margin-top: auto;
+}
+
+.sidebar-actions button {
+    cursor: pointer;
+}
+
+
+.sidebar-theme {
+    width: 100%;
+    font-size: 1.25rem;
+}
+
+.sidebar-theme span {
+    font-size: var(--normal-font);
+    font-family: var(--body-font);
+}
+
+/* Show Sidebar */
+.show-sidebar {
+    left: 0;
+}
+
+.active-link {
+    color: var(--primary-color);
+}
+
+.active-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 3px;
+    height: 20px;
+    background-color: var(--primary-color);
+}
+
+/* Dark Theme Variables */
+body.dark-theme {
+    --primary-color:#5d7b6fea ;
+    --secondary-color: white;
+    --text-color: #b4b4b470;
+    --body-color: #111827;
+    --shadow-color: #aca9a90e;
+}
+
+/* Small Devices */
+@media screen and (max-width: 360px) {
+    .header-container {
+        padding-inline: 1rem;
+    }
+
+    .sidebar {
+        width: max-content;
+    }
+
+    .sidebar-info,
+    .sidebar-link span {
+        display: none;
+    }
+
+    .sidebar-user,
+    .sidebar-list,
+    .sidebar-actions {
+        justify-content: center;
+    }
+
+    .sidebar-user,
+    .sidebar-link {
+        grid-template-columns: max-content;
+    }
+
+    .sidebar-user {
+        padding: 0;
+    }
+
+    .sidebar-link {
+        padding-inline: 2rem;
+    }
+
+    .sidebar-title {
+        padding-inline: .5rem;
+        margin-inline: auto;
+    }
+
+}
+
+/* For Large Screens */
+
+@media screen and (min-width: 1150px) {
+    .header {
+        margin:1rem;
+        padding-left: 340px;
+        transition: padding .4s;
+    }
+
+    .header-container {
+    height: calc(var(--header-height) + 2rem);
+    padding-inline: 2rem;
+    }
+
+    .header-logo {
+        order: 1;
+    }
+
+    .sidebar {
+        left: 0;
+        width: 316px;
+        margin: 1rem;
+    }
+
+    .sidebar-info,
+    .sidebar-link span {
+        transition: opacity .4s;
+    }
+
+    .sidebar-user,
+    .sidebar-title {
+        transition: padding .4s;
+    }
+
+    /* Reduce sidebar */
+    .show-sidebar {
+        width: 90px;
+    }
+
+    .show-sidebar .sidebar-user {
+        padding-left: 1.25rem;
+    }
+
+    .show-sidebar .sidebar-title {
+        padding-left: 0;
+        margin-inline: auto;
+    }
+
+    .show-sidebar .sidebar-info,
+    .show-sidebar .sidebar-link span {
+        opacity: 0;
+    }
+
+    .main {
+        padding-left: 340px;
+        padding-top: 8rem;
+        transition: padding .4s;
+    }
+
+    /* Adding padding */
+    .left-pd {
+        padding-left: 114px;
+    }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Network Status Check - Khaleed.dev</title>
+  </head>
+  <body>
+    <div class="toast" id="success">
+      <i class="bi bi-wifi icon"></i>
+      <div class="message">
+        <div class="title">You're online now</div>
+        <div class="description">Hurray! internet is connected</div>
+      </div>
+
+      <i class="bi bi-x-lg close"></i>
+    </div>
+
+    <div class="toast" id="error">
+      <i class="bi bi-wifi icon"></i>
+      <div class="message">
+        <div class="title">You're offline now</div>
+        <div class="description">Opps! internet is disconnected</div>
+      </div>
+
+      <i class="bi bi-x-lg close"></i>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
